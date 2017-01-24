@@ -1,0 +1,27 @@
+Hedgehog bot is a small little MDF robot powered by the Wemos D2
+
+There's a whole website dedicated to it: http://www.hedgehogbot.co.uk/
+
+We hold some of the resources on Google drive: https://drive.google.com/open?id=0B-sOGxoTtrCcfjN3QzI2NDJjVWFHbUtrUFpkRHVxamtBNDZNMEc2YkE1NU1Nc3REaHpIRXM
+
+But some of them are also on Github: https://github.com/MVSE-Outreach/arduino-hedgehog-bot
+
+
+# Internal knowledge
+
+* Bodies are cut out by the workshop in Queens
+* We have a set of memory sticks (purple, green, red, black all the same style) with the libraries, arduino software and drivers to use at workshops
+* @Bristol have to add a list of websites to their filtering rules to allow participants to download the arduino, the esp8266 package for Arduino, the libraries from google drive and access hedgehogbot.co.uk.
+
+
+## URLs that need to be accessible
+
+* https://www.arduino.cc/en/Main/Software
+* http://www.hedgehogbot.co.uk/
+* https://drive.google.com/folderview?id=0B-sOGxoTtrCcY0FkaEtEd3dPME0&usp=sharing
+* http://arduino.esp8266.com/stable/package_esp8266com_index.json
+* http://esp8266.github.com/
+* http://github.com
+* http://esp8266.com
+* http://arduino.esp8266.com
+* http://youtube.com
