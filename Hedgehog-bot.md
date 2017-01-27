@@ -6,6 +6,11 @@ We hold some of the resources on Google drive: https://drive.google.com/open?id=
 
 But some of them are also on Github: https://github.com/MVSE-Outreach/arduino-hedgehog-bot
 
+# Random useful information
+
+* Rubber bands 50mm x 3mm work well for adding grip to the wheels without falling off
+* OS X CH340 support (the chip for USB to UART necessary to communicate with the esp8266) is abysmal (see http://kig.re/2014/12/31/how-to-use-arduino-nano-mini-pro-with-CH340G-on-mac-osx-yosemite.html for details on how to get it to work). Frankly not worth the effort, just tell people to bring Linux or Windows laptops.
+
 
 # Internal knowledge
 
