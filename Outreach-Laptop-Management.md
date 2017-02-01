@@ -1,0 +1,36 @@
+# Outreach Laptop Management
+
+## Overview
+
+The MVSE Outreach programme has a number of laptops that it uses for its events. These laptops are maintained by IT Services but the requirements for them (including when they are needed) are specified by us. The task of managing the laptops involves two main aspects: bookings for events; and coordination of technical requirements. 
+
+## Purpose
+
+### Bookings for events
+
+The purpose of this aspect is to ensure that we are able to obtain the laptops from IT Services at the right times for our outreach events. IT Services need as much notice as possible (minimum 1 week) in order to set up user accounts on all the laptops. A new user account is required for each event (due to data protection laws). We also usually need to book the laptops for on day in advance of the event, in order to charge all the laptops overnight.
+
+### Coordination of technical requirements
+
+The purpose of this aspect is to ensure that the laptops have all the software (and in some cases firmware and hardware) necessary to run the various Digimakers workshops. Each workshop has a unique set of requirements ranging from just neeeding a web browser and wifi to needing the full Arduino IDE with custom board configurations installed. Coordination of this requires the OTA to gather the various technical requirements and submit them to IT Services for the various changes to be made with sufficient advance notice. 
+
+## Details
+
+At the time of writing, the outreach programme owned 31 laptops.
+
+### Bookings for events
+
+*Note: Please ask Caroline for the name of the person in IT Services who we usually work with.*
+
+1. A list of all confirmed events should be submitted to IT Services (Zone E) in a single ticket at the start of term. 
+2. A separate ticket for each confirmed event should be submitted to IT Services (Zone E) as soon as possible with the following information:
+  * Date and time of the event
+  * Date and time that the laptops will be collected (usualy 12pm the day before)
+  * Number of laptops required
+  * Any important notes
+  * Name of the person who will collect them
+3. TODO
+
+### Coordination of technical requirements
+
+1. TODO
