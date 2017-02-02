@@ -38,4 +38,8 @@ At the time of writing, the outreach programme owned 31 laptops.
 
 ### Coordination of technical requirements
 
-1. TODO
+Each workshop has its own specific technical requirements. Running any workshop at Digimakers or in schools also brings its own set of challenges. This aspect of the task involves translating from what workshop creators and leaders say they need new or fixed, into tickets submitted to IT or solutions we do ourselves.
+
+1. For each new workshop, determine its technical requirements: hardware, software, system configuration, user accounts, software licenses, data protection compliance, etc.
+2. For each requirement, determine (to the best of your ability) whether it requires an admin change on the laptops, a system build change, a change to Windows, a user account change or similar. If so, submit a ticket to IT Services. If not, organise outreach helpers to perform the change on all the laptops manually. If the change needs to be permanent, you may also need to inform IT Services of the change.
+3. For any specific issues with individual laptops, note down the Service Tag (the ITXXXXXX number on the bottom of the laptop), the name of the issue and a detailed description of the issue (cause, reproduction case if possible, etc). Submit this as a ticket to IT Services (remember to CC Caroline) and continue communication with IT to resolve the issue.
