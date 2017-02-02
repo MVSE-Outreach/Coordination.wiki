@@ -29,7 +29,12 @@ At the time of writing, the outreach programme owned 31 laptops.
   * Number of laptops required
   * Any important notes
   * Name of the person who will collect them
-3. TODO
+3. Collect laptops on the day of or the day before an event
+  * If collecting the day before, set them up to charge overnight. 
+  * Charging overnight requires careful planning. The charging location must be secure and able to supply sufficient power. Each charger draws 1.5A at 240V~. A double floor socket is typically rated to 20A total for both sockets, max 13A per socket. This means at most 8 chargers (advisable only 6) can be plugged into a single socket (using extension leads) and at most 13 for the whole socket (advisable max 8).
+4. Gather, shutdown and give laptops to workshop leader on the day of the event. Also provide the power supplies.
+5. Receive laptops after an event. Count them and ensure they are all shutdown (not slept) before returning them to IT Services. Also return the power supplies.
+6. Any malfunctions or issues with the laptops: See "Coordination of technical requirements".
 
 ### Coordination of technical requirements
 
