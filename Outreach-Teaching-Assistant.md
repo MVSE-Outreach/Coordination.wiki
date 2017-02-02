@@ -1,5 +1,3 @@
-# Outreach Teaching Assistant
-
 This page and its subpages describe the Outreach Teaching Assistant (OTA) role(s). Below you will find a list of the tasks and projects undertaken by the OTA. Each project has an overview below. Each task has a page which contains an overview of the task and then the details of how to perform said task.
 
 # Projects
