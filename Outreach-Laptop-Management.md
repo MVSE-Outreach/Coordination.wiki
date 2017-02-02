@@ -1,5 +1,3 @@
-# Outreach Laptop Management
-
 ## Overview
 
 The MVSE Outreach programme has a number of laptops that it uses for its events. These laptops are maintained by IT Services but the requirements for them (including when they are needed) are specified by us. The task of managing the laptops involves two main aspects: bookings for events; and coordination of technical requirements. 
