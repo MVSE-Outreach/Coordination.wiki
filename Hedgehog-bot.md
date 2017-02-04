@@ -38,3 +38,4 @@ But some of them are also on Github: https://github.com/MVSE-Outreach/arduino-he
 * People still hook up the drivers the wrong way round, we need to make this information really prominent, and repeat it each time we show them how to hook the driver up.
 * The driver board wiring diagrams are confusing
 * The driver board fritzing diagram isn't quite like reality
+* The Arduino ESP8266 BSP lives in %USERPROFILE%/AppData/Local/Arduino15 on Windows, on Linux, there's $ARDUINO_SKETCHBOOK_DIR/hardware and $HOME/.arduino15
