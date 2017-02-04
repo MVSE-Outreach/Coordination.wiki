@@ -36,3 +36,5 @@ But some of them are also on Github: https://github.com/MVSE-Outreach/arduino-he
 * The website says not to plug in the battery when programming, however this is wrong, the battery DOES need to be plugged in
 * @Bristol wifi still wouldn't allow us to download the board package, we had to manually copy AppData/Local/Arduino15 from a setup laptop to peoples computers
 * People still hook up the drivers the wrong way round, we need to make this information really prominent, and repeat it each time we show them how to hook the driver up.
+* The driver board wiring diagrams are confusing
+* The driver board fritzing diagram isn't quite like reality
