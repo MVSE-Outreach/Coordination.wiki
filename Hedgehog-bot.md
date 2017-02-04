@@ -41,4 +41,10 @@ But some of them are also on Github: https://github.com/MVSE-Outreach/arduino-he
 * The Arduino ESP8266 BSP lives in %USERPROFILE%/AppData/Local/Arduino15 on Windows, on Linux, there's $ARDUINO_SKETCHBOOK_DIR/hardware and $HOME/.arduino15
 * Dead 9V batteries, buy a decent brand
 * Add the CH340 drivers to the memory sticks (some Windows PCs needed these)
-* 
+* No one came with their laptops set up despite being asked to set them up. Perhaps the sign up sheet didn't have the information? Or maybe people didn't read it.
+* Uni laptops were wiped after our Wednesday setup (turns out this happens each time the laptops are sent out for a workshop for data protection reasons).
+
+## 2017-02-04 Actions
+* Get CH340 Drivers on memory sticks
+* Super glue elastic bands on wheels (along the edge)
+* Get Uni laptops set up properly.
