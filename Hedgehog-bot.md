@@ -37,5 +37,8 @@ But some of them are also on Github: https://github.com/MVSE-Outreach/arduino-he
 * @Bristol wifi still wouldn't allow us to download the board package, we had to manually copy AppData/Local/Arduino15 from a setup laptop to peoples computers
 * People still hook up the drivers the wrong way round, we need to make this information really prominent, and repeat it each time we show them how to hook the driver up.
 * The driver board wiring diagrams are confusing
-* The driver board fritzing diagram isn't quite like reality
+* The driver board fritzing diagram isn't quite like reality, adapt it to show the jumper on the side 4 pins
 * The Arduino ESP8266 BSP lives in %USERPROFILE%/AppData/Local/Arduino15 on Windows, on Linux, there's $ARDUINO_SKETCHBOOK_DIR/hardware and $HOME/.arduino15
+* Dead 9V batteries, buy a decent brand
+* Add the CH340 drivers to the memory sticks (some Windows PCs needed these)
+* 
