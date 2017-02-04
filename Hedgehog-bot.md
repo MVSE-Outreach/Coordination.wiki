@@ -30,3 +30,8 @@ But some of them are also on Github: https://github.com/MVSE-Outreach/arduino-he
 * http://esp8266.com
 * http://arduino.esp8266.com
 * http://youtube.com
+
+## 2017-02-04 Washup
+
+* The website says not to plug in the battery when programming, however this is wrong, the battery DOES need to be plugged in
+* @Bristol wifi still wouldn't allow us to download the board package, we had to manually copy AppData/Local/Arduino15 from a setup laptop to peoples computers
