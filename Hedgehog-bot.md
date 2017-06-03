@@ -48,3 +48,9 @@ But some of them are also on Github: https://github.com/MVSE-Outreach/arduino-he
 * Get CH340 Drivers on memory sticks
 * Super glue elastic bands on wheels (along the edge)
 * Get Uni laptops set up properly.
+
+## 2017-06-03 Actions
+* Add CH340 driver installation to instructions
+* Get uni laptops set up by uni
+* Throw away all bad batmans & redo them
+* Figure out a new way of adding traction to the wheels/wheel replacement
